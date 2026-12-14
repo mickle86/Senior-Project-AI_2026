@@ -62,7 +62,7 @@ y_train = np.array(y_train)
 y_test = np.array(y_test)
 
 #PCA
-pca = PCA(n_components=20).fit(X_train) #max 280
+pca = PCA(n_components=100).fit(X_train) #max 280
 X_train_pca = pca.transform(X_train)
 X_test_pca = pca.transform(X_test)
 
