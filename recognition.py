@@ -6,6 +6,7 @@ Given a new image, recognize whether it is a face image or not.
 Test it on the left-out 2 × 35 subjects,
 the left-out 10 × 5 subjects, and some "non-face" images
 """
+
 def reconstruction_error(pca_model, image):
     projected = pca_model.transform([image])          #image into eighenface weights
     rebuilt = pca_model.inverse_transform(projected)[0] #weights -> image 
